@@ -59,6 +59,19 @@ A clean **Streamlit interface** makes the model easy to use for live news predic
 
 ---
 
+## ▶️ Run Locally
+
+```bash
+git clone https://github.com/Sathvika68/NewsAuthenticityAnalyzer.git
+cd NewsAuthenticityAnalyzer
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The trained model (`gbc_model.pkl`) and TF-IDF vectorizer (`vectorizer.pkl`) are included, so the app runs without retraining. To retrain, open `fake-news-detection.ipynb`.
+
+---
+
 ## 📂 Dataset
 
 - **Source:** [Fake and Real News Dataset – Kaggle](https://www.kaggle.com/datasets/jainpooja/fake-news-detection)
